@@ -277,9 +277,12 @@ To show the Banner Ads, add the following code in your application.
  
 
 ## Advanced Usage
-1. Permissions Explained 
+
+**1. Permissions Explained** 
+
 To show a variety of ad units in the apps, the following permissions are needed.
- 
+
+
     <uses-permission android:name="android.permission.INTERNET"/>
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
     <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
@@ -288,16 +291,25 @@ To show a variety of ad units in the apps, the following permissions are needed.
     <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
 
 
-**INTERNET /ACCESS_NETWORK_STATE**
-Allows an application to create network sockets.
-**ACCESS_WIFI_STATE**
-Allows an application to view the information about the state of Wi-Fi.
-**READ_PHONE_STATE**
-Allows an application to monitor the app behavior to optimize the ads show.
-**WRITE_EXTERNAL_STORAGE**
-Allows an application to download ad creatives.
-**SYSTEM_ALERT_WINDOW**
-Allows using floating icon ad.
+> * INTERNET /ACCESS_NETWORK_STATE
+
+> Allows an application to create network sockets.
+
+> * ACCESS_WIFI_STATE
+
+> Allows an application to view the information about the state of Wi-Fi.
+
+> * READ_PHONE_STATE
+
+> Allows an application to monitor the app behavior to optimize the ads show.
+
+> * WRITE_EXTERNAL_STORAGE
+
+> Allows an application to download ad creatives.
+
+> * SYSTEM_ALERT_WINDOW
+
+> Allows using floating icon ad.
 
 If you have any questions regarding the permissions, feel free to contact us 
 publisher@mobvista.com.
@@ -305,8 +317,9 @@ publisher@mobvista.com.
 
  
 
-2. AdListener
-//AdListener is an optional function; all the ad types can be listened if needed.
+**2. AdListener**
+
+AdListener is an optional function; all the ad types can be listened if needed.
 
     //simply use
     IAdListener adListener = new IAdListener() {
@@ -314,19 +327,23 @@ publisher@mobvista.com.
 			    public void onAdLoaded() {
 				    //do something…
 			    }
-    @Override
+
+                            @Override
 			    public void onAdFailToLoad() {
 				    //do something…
 			    }
-    @Override
+
+                            @Override
 			    public void onAdShow() {
 				    //do something…
 			    }
-    @Override
+
+                            @Override
 			    public void onAdClick() {
 				    //do something…
 			    }
-    @Override
+
+                            @Override
 			    public void onAdClose() {
 				    //do something…
 			    }
