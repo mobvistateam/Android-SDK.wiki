@@ -1,4 +1,4 @@
-# Introduction
+## Introduction
 This document will guide you through the integration process of the Mobvista SDK, which will help you monetize your traffic from Android applications.  
 
 >NOTES:
@@ -10,13 +10,13 @@ This document will guide you through the integration process of the Mobvista SDK
  
  
 
-# Step1. Including Mobvista SDK jar file
+## Step1. Including Mobvista SDK jar file
 
 Copy mobvista_cloud_sdk_x.x.x.jar file to the “libs” directory of your project.
 Example:
  
 
-# Step2.  Update your Manifest file
+## Step2.  Update your Manifest file
 
 Under the main manifest tag, add the following permissions:
     
@@ -47,12 +47,12 @@ Under the application tag, add your API KEY and APP ID:
 
 Example:
 
-# Step3. Show ads
+## Step3. Show ads
 
 > NOTES:
 > You can show the ad by simply adding code in main thread
 
-## Initialization
+### Initialization
 
 >IMPORTANT:
 
@@ -88,7 +88,7 @@ And some life cycle callbacks, these methods are mandatory for all the ad format
     }
 
 
-## Show 3D App-Wall Ads (Highly Recommended)
+### Show 3D App-Wall Ads (Highly Recommended)
 The 3D App-wall is the most engaged ad format, with eye-catching design, users can interact with the app wall by sliding the ads, this powerful ad format boosts your conversation rate and revenue dramatically. 
 
 
@@ -105,7 +105,7 @@ The 3D App-wall is the most engaged ad format, with eye-catching design, users c
 
  
 
-## Show Full screen (High eCPM)
+### Show Full screen (High eCPM)
 Beautifully designed by Mobvista, Full screen is even more capable than before. With excellent user experience, it will help you to earn more and engage more.
 
 
@@ -125,7 +125,7 @@ Beautifully designed by Mobvista, Full screen is even more capable than before. 
  
 
 
-## Show Splash Ads
+### Show Splash Ads
 Show an ad when loading your app, and it can be used as a loading splash page in your app.
 
 
@@ -145,7 +145,7 @@ Parameters:
 Logo Id : the logo you upload, 128*128 is recommended.
 String name : your app’s name.
 
-### Show Interval Ads
+Show Interval Ads
 Show an ad when users return to your app after an interval. If users come back in 5 minutes, ads won’t be shown in order to protect user experience.
 
 
@@ -161,7 +161,7 @@ Show an ad when users return to your app after an interval. If users come back i
 
  
 
-### Show Exit Ads
+Show Exit Ads
 Show an ad when users exit your app, with a well designed overlay, you catch the last chance to get installs. 
 
 
@@ -182,7 +182,7 @@ Show an ad when users exit your app, with a well designed overlay, you catch the
 
 
 
-## Show Expandable Interstitial Ads
+### Show Expandable Interstitial Ads
 Show an overlay with three slide-able ads, which is designed to display over your app, while the app is still visible in the background. This is one of the most popular ad formats for publishers.
 
 
@@ -195,7 +195,7 @@ Show an overlay with three slide-able ads, which is designed to display over you
  
  
 
-Show Floating icon Ads (Recommended)
+### Show Floating icon Ads (Recommended)
 Float icon ads provide a new entrance, it has the best click through rate with a small red dot interests users to find more. What’s more, you can customize the icon to fit for your app design.
 
  
@@ -205,7 +205,7 @@ Float icon ads provide a new entrance, it has the best click through rate with a
 
  
 
-Show Interactive Ads
+### Show Interactive Ads
 Engaging animation to attract more users’ attention, it can also be customized by yourself.
 
 Soft Kitty
@@ -221,7 +221,7 @@ More about customizing the animation, please refer to advanced usage
 
  
 
-Show Banners 
+### Show Banners 
 To show the Banner Ads, add the following code in your application.
 
 
@@ -242,7 +242,7 @@ To show the Banner Ads, add the following code in your application.
 
  
 
-Advanced Usage
+## Advanced Usage
 1. Permissions Explained 
 To show a variety of ad units in the apps, the following permissions are needed.
  
