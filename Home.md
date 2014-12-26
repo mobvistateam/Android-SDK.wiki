@@ -24,7 +24,7 @@ Under the main manifest tag, add the following permissions:
     <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
     <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
 
-> Note: More about permissions usage, please refer to Permissions Explained.
+> Note: More about permissions usage, please refer to [Permissions Explained](https://github.com/mobvistateam/ADN/wiki#advanced-usage).
 
 Under the <application> element, add your new activities and service:
 
@@ -40,7 +40,7 @@ Under the application tag, add your API KEY and APP ID:
 
     <meta-data android:name="mobvista.ads.sdk.apikey" android:value="your api key"/>
     <meta-data android:name="mobvista.ads.sdk.appid" android:value="your app id"/>
-> Note: You can find API KEY and APP ID in the developers’ portal.
+> Note: You can find API KEY and APP ID in the developer portal.
 
 Example:
 
@@ -388,7 +388,7 @@ To show the Banner Ads, add the following code in your application.
 
 ## Advanced Usage
 
-**1. Permissions Explained** 
+**Permissions Explained** 
 
 To show a variety of ad units in the apps, the following permissions are needed.
 
@@ -423,42 +423,3 @@ Allows using floating icon ad.
 
 If you have any questions regarding the permissions, feel free to contact us 
 publisher@mobvista.com.
-
-
- 
-
-**2. AdListener**
-
-AdListener is an optional function; all the ad types can be listened if needed.
-
-    //simply use
-    IAdListener adListener = new IAdListener() {
-			    @Override
-			    public void onAdLoaded() {
-				    //do something…
-			    }
-
-                            @Override
-			    public void onAdFailToLoad() {
-				    //do something…
-			    }
-
-                            @Override
-			    public void onAdShow() {
-				    //do something…
-			    }
-
-                            @Override
-			    public void onAdClick() {
-				    //do something…
-			    }
-
-                            @Override
-			    public void onAdClose() {
-				    //do something…
-			    }
-		    });
- 
-
-
- 
