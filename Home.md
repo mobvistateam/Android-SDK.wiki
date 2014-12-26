@@ -88,8 +88,8 @@ And some life cycle callbacks, these methods are mandatory for all the ad format
     }
 
 
-### Show 3D App-Wall Ads (Highly Recommended)
-The 3D App-wall is the most engaged ad format, with eye-catching design, users can interact with the app wall by sliding the ads, this powerful ad format boosts your conversation rate and revenue dramatically. 
+### 3D App-Wall Ads (Highly Recommended)
+The 3D App-wall is the most engaged ad format, with eye-catching design, users can interact with the app wall by sliding the ads, and this powerful ad format boosts your conversation rate and revenue dramatically. 
 
 
 
@@ -105,7 +105,7 @@ The 3D App-wall is the most engaged ad format, with eye-catching design, users c
 
  
 
-### Show Full screen (High eCPM)
+### Full screen (High eCPM)
 Beautifully designed by Mobvista, Full screen is even more capable than before. With excellent user experience, it will help you to earn more and engage more.
 
 
@@ -125,7 +125,10 @@ Beautifully designed by Mobvista, Full screen is even more capable than before. 
  
 
 
-### Show Splash Ads
+
+
+We strongly recommend displaying the full screen ad on the app start phase, exit phase or other interactive phase, for example when user finish a stage in the app. Examples as below:
+Splash ad
 Show an ad when loading your app, and it can be used as a loading splash page in your app.
 
 
@@ -142,10 +145,20 @@ Show an ad when loading your app, and it can be used as a loading splash page in
 
  
 Parameters: 
-Logo Id : the logo you upload, 128*128 is recommended.
-String name : your app’s name.
+Logo Id: the logo you upload, 128*128 is recommended.
+String name: your app’s name.
 
-Show Interval Ads
+
+
+
+
+
+
+
+
+
+
+Interval ad
 Show an ad when users return to your app after an interval. If users come back in 5 minutes, ads won’t be shown in order to protect user experience.
 
 
@@ -160,10 +173,8 @@ Show an ad when users return to your app after an interval. If users come back i
 
 
  
-
-Show Exit Ads
-Show an ad when users exit your app, with a well designed overlay, you catch the last chance to get installs. 
-
+Exit ad
+Show an ad when users exit your app, with a well-designed overlay, you catch the last chance to get installs. 
 
 
 
@@ -180,9 +191,7 @@ Show an ad when users exit your app, with a well designed overlay, you catch the
 
  
 
-
-
-### Show Expandable Interstitial Ads
+### Overlay Ad
 Show an overlay with three slide-able ads, which is designed to display over your app, while the app is still visible in the background. This is one of the most popular ad formats for publishers.
 
 
@@ -195,8 +204,8 @@ Show an overlay with three slide-able ads, which is designed to display over you
  
  
 
-### Show Floating icon Ads (Recommended)
-Float icon ads provide a new entrance, it has the best click through rate with a small red dot interests users to find more. What’s more, you can customize the icon to fit for your app design.
+### Floating icon
+Float icon ads provide a new entrance; it has the best click through rate with a small red dot interests user to find more. What’s more, you can customize the icon to fit for your app design.
 
  
 
@@ -205,23 +214,7 @@ Float icon ads provide a new entrance, it has the best click through rate with a
 
  
 
-### Show Interactive Ads
-Engaging animation to attract more users’ attention, it can also be customized by yourself.
-
-Soft Kitty
- 
- 
-
-Note: You can also customize the animation, using the character in your game, or any canton character you like.
-More about customizing the animation, please refer to advanced usage
-
-
-
-
-
- 
-
-### Show Banners 
+### Banners 
 To show the Banner Ads, add the following code in your application.
 
 
@@ -264,5 +257,8 @@ publisher@mobvista.com.
  
 
 2. AdListener
-//AdListener is an optional function, all the ad types can be listened if needed.
+//AdListener is an optional function; all the ad types can be listened if needed.
+ 
+
+
  
