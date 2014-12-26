@@ -128,8 +128,17 @@ Beautifully designed by Mobvista, Full screen is even more capable than before. 
 
 
 We strongly recommend displaying the full screen ad on the app start phase, exit phase or other interactive phase, for example when user finish a stage in the app. Examples as below:
-Splash ad
+
+**Splash ad**
 Show an ad when loading your app, and it can be used as a loading splash page in your app.
+
+    //In onCreate()
+    //simply use
+    mMobAd.showSplashAd(null, R.drawable.logo, "My App Name");
+
+    //or with IAdListener
+    mMobAd.showSplashAd(mAdListener, R.drawable.logo, "My App Name");
+
 
 
 
@@ -144,7 +153,7 @@ Show an ad when loading your app, and it can be used as a loading splash page in
 
 
  
-Parameters: 
+> Parameters: 
 Logo Id: the logo you upload, 128*128 is recommended.
 String name: your app’s name.
 
@@ -158,8 +167,16 @@ String name: your app’s name.
 
 
 
-Interval ad
+**Interval ad**
 Show an ad when users return to your app after an interval. If users come back in 5 minutes, ads won’t be shown in order to protect user experience.
+
+    // In onResume()
+    @Override 
+    Protected void onResume() {
+    super.onResume();
+    mMobAd.showReturnAds();
+    }
+
 
 
 
@@ -173,8 +190,19 @@ Show an ad when users return to your app after an interval. If users come back i
 
 
  
-Exit ad
+**Exit ad**
 Show an ad when users exit your app, with a well-designed overlay, you catch the last chance to get installs. 
+
+    // In onKeyDown()
+    @Override
+        public boolean onKeyDown(int keyCode, KeyEvent event) {
+            if (event.getKeyCode() == KeyEvent.KEYCODE_BACK
+                    && event.getAction() == KeyEvent.ACTION_DOWN) {
+                mMobAd.showQuitAd ();
+                return true;
+            }
+            return super.onKeyDown(keyCode, event);
+    }
 
 
 
@@ -207,6 +235,12 @@ Show an overlay with three slide-able ads, which is designed to display over you
 ### Floating icon
 Float icon ads provide a new entrance; it has the best click through rate with a small red dot interests user to find more. What’s more, you can customize the icon to fit for your app design.
 
+    //simply use
+    mMobAd. showFloatingAd(this, null);
+
+    //or with IAdListener
+    mMobAd. showFloatingAd(this, mAdListener);
+
  
 
 
@@ -217,6 +251,13 @@ Float icon ads provide a new entrance; it has the best click through rate with a
 ### Banners 
 To show the Banner Ads, add the following code in your application.
 
+    //simply use
+    View banner = mMobAd.getBannerAdView(this, null);
+
+    //or with IAdListener
+    View banner = mMobAd.getBannerAdView(this, mAdListener);
+
+    //then add this banner view to your layout.
 
 
 
@@ -239,15 +280,23 @@ To show the Banner Ads, add the following code in your application.
 1. Permissions Explained 
 To show a variety of ad units in the apps, the following permissions are needed.
  
-INTERNET /ACCESS_NETWORK_STATE
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/> 
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+
+
+**INTERNET /ACCESS_NETWORK_STATE**
 Allows an application to create network sockets.
-ACCESS_WIFI_STATE
+**ACCESS_WIFI_STATE**
 Allows an application to view the information about the state of Wi-Fi.
-READ_PHONE_STATE (optional but recommended)
+**READ_PHONE_STATE**
 Allows an application to monitor the app behavior to optimize the ads show.
-WRITE_EXTERNAL_STORAGE
+**WRITE_EXTERNAL_STORAGE**
 Allows an application to download ad creatives.
-SYSTEM_ALERT_WINDOW
+**SYSTEM_ALERT_WINDOW**
 Allows using floating icon ad.
 
 If you have any questions regarding the permissions, feel free to contact us 
@@ -258,6 +307,30 @@ publisher@mobvista.com.
 
 2. AdListener
 //AdListener is an optional function; all the ad types can be listened if needed.
+
+    //simply use
+    IAdListener adListener = new IAdListener() {
+			    @Override
+			    public void onAdLoaded() {
+				    //do something…
+			    }
+    @Override
+			    public void onAdFailToLoad() {
+				    //do something…
+			    }
+    @Override
+			    public void onAdShow() {
+				    //do something…
+			    }
+    @Override
+			    public void onAdClick() {
+				    //do something…
+			    }
+    @Override
+			    public void onAdClose() {
+				    //do something…
+			    }
+		    });
  
 
 
