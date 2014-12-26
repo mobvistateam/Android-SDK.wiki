@@ -77,14 +77,14 @@ And some life cycle callbacks, these methods are mandatory for all the ad format
     }
     @Override 
     Protected void onDestroy() {
-    super. onDestroy();
-    // important for release memory
+        super. onDestroy();
+        // important for release memory
         mMobAd. onDestroy();
     }
     @Override 
     Protected void onConfigurationChanged(Configuration newConfig) {
-    super.onConfigurationChanged(newConfig);
-    mMobAd.onConfigurationChanged(newConfig);
+        super.onConfigurationChanged(newConfig);
+        mMobAd.onConfigurationChanged(newConfig);
     }
 
 
