@@ -42,7 +42,6 @@ Under the application tag, add your API KEY and APP ID:
     <meta-data android:name="mobvista.ads.sdk.appid" android:value="your app id"/>
 > Note: You can find API KEY and APP ID in the developer portal.
 
-Example:
 
 ## Step3. Show ads
 
@@ -417,7 +416,7 @@ _WRITE_EXTERNAL_STORAGE_
 
 Allows an application to download ad creatives.
 
-_SYSTEM_ALERT_WI> NDOW_
+_SYSTEM_ALERT_WINDOW_
 
 Allows using floating icon ad.
 
