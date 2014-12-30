@@ -27,3 +27,6 @@ Example:
 Under the main manifest tag, add the following permissions:
 
 
+Under the <application> element, add your new activities
+
+
