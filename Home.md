@@ -4,7 +4,8 @@
 > This document will guide you through the integration process of the Mobvista SDK, which will help you monetize your traffic from Android applications. 
     
     
-**[Quick Start](https://github.com/mobvistateam/ADN/wiki/Quick-Start)**     
+**Mandatory Steps**   
+* **[Quick Start](https://github.com/mobvistateam/ADN/wiki/Quick-Start)**     
     
 **Show ads**     
 * [Show Banner Ad](https://github.com/mobvistateam/ADN/wiki/Show-Banner-Ad)    
