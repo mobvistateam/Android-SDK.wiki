@@ -1,8 +1,9 @@
 ## Android Quick Start
 
 * Introduction.
-* step1. Including Mobvista SDK jar file.
-* step2. Update your Manifest file.
+* Step1. Including Mobvista SDK jar file.
+* Step2. Update your Manifest file.
+* Step3. Initialization
 
 
 
@@ -11,7 +12,7 @@ This document will guide you through the integration process of the Mobvista SDK
 
 > NOTES:
 > * The code samples in this document can be copy/pasted into your source code
-> * Please notice that steps 1-2 are **mandatory**
+> * Please notice that steps 1-3 are **mandatory**
 > * If you have any questions, contact us via publisher@mobvista.com
 
 
@@ -64,4 +65,30 @@ Under the <application> element, add your new activities
 	    android:theme="@android:style/Theme.Translucent"
 	    android:configChanges="orientation|keyboardHidden|screenSize" />
 	<!-- MobvistaSDK *end* -->
+```
+
+### Step3. Initialization
+In your activity, go to the OnCreate method and before calling setContentView(),  create MobvistaAd instance:
+```java
+    //Initialization SDK
+    MobvistaAd mMobvistaAd = new MobvistaAd(this, ”your app ID”, ”your apiKey”);
+```
+And some life cycle callbacks, these methods are mandatory for all the ad formats:
+```java
+    @Override 
+    Protected void onResume() {
+        super.onResume();
+        mMobAd.onResume();
+    }
+    @Override 
+    Protected void onPause() {
+        super. onPause();
+        mMobAd. onPause();
+    }
+    @Override 
+    Protected void onDestroy() {
+        super. onDestroy();
+        // important for release memory
+        mMobAd. onDestroy();
+    }
 ```
