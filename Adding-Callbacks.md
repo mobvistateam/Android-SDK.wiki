@@ -12,9 +12,9 @@ A separate class implementing AdListener may be defined, or you can choose to in
 ```java
     mMobvistaAd.loadFullscreenAd(this, new AdListener() {
          @Override
-	 public void onAdLoaded() {
-	     //do something…
-	 }
+         public void onAdLoaded() {
+             //do something…
+         }
          @Override
          public void onAdFailToLoad() {
              //do something…
