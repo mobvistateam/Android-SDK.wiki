@@ -9,8 +9,7 @@
 * [Show Exit Ads](https://github.com/mobvistateam/ADN/wiki/Show-Exit-Ads)  
 * [Show Expandable Interstitial Ads](https://github.com/mobvistateam/ADN/wiki/Show-Expandable-Interstitial-Ads)  
 * [Show Floating icon Ads ](https://github.com/mobvistateam/ADN/wiki/Show-Floating-icon-Ads)  
-* [Show Interactive Ads](https://github.com/mobvistateam/ADN/wiki/Show-Interactive-Ads)  
-* [Show Full screen (High eCPM)](https://github.com/mobvistateam/ADN/wiki/Show-Full-Screen-(High-eCPM))   
+* [Show Interactive Ads](https://github.com/mobvistateam/ADN/wiki/Show-Interactive-Ads)   
        
 **Advanced Usage**     
 * [Permissions Explained](https://github.com/mobvistateam/ADN/wiki/Permissions-Explained)       
