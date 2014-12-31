@@ -1,4 +1,3 @@
-### Banners 
 To show the Banner Ads, add the following code in your application.
 ```java
     //simply use
