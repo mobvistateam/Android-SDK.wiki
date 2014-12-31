@@ -26,17 +26,22 @@ Example:
 ### Step2.  Update your Manifest file
 Under the main manifest tag, add the following permissions:
 ```xml
+    <!-- MobvistaSDK *begin* -->
     <uses-permission android:name="android.permission.INTERNET"/>
     <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
     <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
     <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <!-- For floating icon Ad (Optional) -->
     <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/> 
+    <!-- MobvistaSDK *end* -->
 ```
 
 
 Under the <application> element, add your new activities
 ```xml
+	<!-- MobvistaSDK *begin* -->
+	<!-- For admob (Optional) -->
 	<activity android:name="com.google.ads.AdActivity"
 	    android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize"/>
 	
@@ -44,16 +49,19 @@ Under the <application> element, add your new activities
 	    android:theme="@android:style/Theme.Translucent"
 	    android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize"/>
 	
+	<!-- For mobfox (Optional) -->
 	<activity android:name="com.adsdk.sdk.banner.InAppWebView"
 	    android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" />
 	
 	<activity android:name="com.adsdk.sdk.mraid.MraidBrowser"
 	    android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" />
-	
+
+	<!-- For stratapp (Optional) -->
 	<activity android:name="com.startapp.android.publish.list3d.List3DActivity"
 	    android:theme="@android:style/Theme" />
 	
 	<activity android:name="com.startapp.android.publish.AppWallActivity"
 	    android:theme="@android:style/Theme.Translucent"
 	    android:configChanges="orientation|keyboardHidden|screenSize" />
+	<!-- MobvistaSDK *end* -->
 ```
