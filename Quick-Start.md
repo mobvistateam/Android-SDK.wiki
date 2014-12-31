@@ -1,5 +1,3 @@
-## Android Quick Start
-
 * Introduction.
 * Step1. Including Mobvista SDK jar file.
 * Step2. Update your Manifest file.
