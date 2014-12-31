@@ -40,7 +40,7 @@ Under the main manifest tag, add the following permissions:
 Under the <application> element, add your new activities
 ```xml
 	<!-- MobvistaSDK *begin* -->
-	<!-- For admob (Optional) -->
+	<!-- For admob -->
 	<activity android:name="com.google.ads.AdActivity"
 	    android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize"/>
 	
@@ -48,14 +48,14 @@ Under the <application> element, add your new activities
 	    android:theme="@android:style/Theme.Translucent"
 	    android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize"/>
 	
-	<!-- For mobfox (Optional) -->
+	<!-- For mobfox -->
 	<activity android:name="com.adsdk.sdk.banner.InAppWebView"
 	    android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" />
 	
 	<activity android:name="com.adsdk.sdk.mraid.MraidBrowser"
 	    android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" />
 
-	<!-- For stratapp (Optional) -->
+	<!-- For stratapp -->
 	<activity android:name="com.startapp.android.publish.list3d.List3DActivity"
 	    android:theme="@android:style/Theme" />
 	
