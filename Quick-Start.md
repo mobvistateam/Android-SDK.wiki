@@ -5,7 +5,7 @@
 
 
 
-### Introduction
+#### Introduction
 This document will guide you through the integration process of the Mobvista SDK, which will help you monetize your traffic from Android applications. 
 
 > NOTES:
@@ -16,13 +16,13 @@ This document will guide you through the integration process of the Mobvista SDK
 
 
 
-### Step1. Including Mobvista SDK jar file
+#### Step1. Including Mobvista SDK jar file
 Copy **mobvista_sdk_x.x.x.jar** file to the **“libs”** directory of your project.
 Example:
 
 
 
-### Step2.  Update your Manifest file
+#### Step2.  Update your Manifest file
 Under the main manifest tag, add the following permissions:
 ```xml
     <!-- MobvistaSDK *begin* -->
@@ -65,7 +65,7 @@ Under the <application> element, add your new activities
 	<!-- MobvistaSDK *end* -->
 ```
 
-### Step3. Initialization
+#### Step3. Initialization
 In your activity, go to the OnCreate method and before calling setContentView(),  create MobvistaAd instance:
 ```java
     //Initialization SDK
