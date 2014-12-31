@@ -7,3 +7,4 @@ Float icon ads provide a new entrance, it has the best click through rate with a
     //or with AdListener
     mMobvistaAd.showFloatingAd(this, mAdListener);
 ```
+More about AdListener usage, see [Adding Callbacks](https://github.com/mobvistateam/ADN/wiki/Adding-Callbacks)
