@@ -1,4 +1,5 @@
-**[Quick Start](https://github.com/mobvistateam/ADN/wiki/Quick-Start)**     
+**Mandatory Steps**   
+* **[Quick Start](https://github.com/mobvistateam/ADN/wiki/Quick-Start)**     
     
 **Show ads**     
 * [Show Banner Ad](https://github.com/mobvistateam/ADN/wiki/Show-Banner-Ad)    
