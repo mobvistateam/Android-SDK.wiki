@@ -20,7 +20,7 @@ Integrating with AdListener callback (**Recommended**)
                 mMobvistaAd.showFullscreenAd();
             }
             //hide other method here...
-        });
+    });
 ```
 
 And you can check the ad is ready to show by this code:
