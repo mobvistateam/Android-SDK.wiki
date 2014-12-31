@@ -2,14 +2,16 @@
 To show the Banner Ads, add the following code in your application.
 ```java
     //simply use
-    //mMobvistaAd is the instance we created before
+    //mMobvistaAd is the instance of MobvistaAd we created before.
     View banner = mMobvistaAd.getBannerAdView(this, null);
 ```
-Or with AdListener. You may optionally track ad lifecycle events like request failures or "click-through" by passing an AdListener Object that implements com.mobvista.cloud.sdk.AdListener. More about AdListener usage, please refer to [Adding callbacks](www.google.com).
+You may optionally track ad lifecycle events like request failures or "click-through" by passing an AdListener Object that implements com.mobvista.cloud.sdk.AdListener. More about AdListener usage, please refer to [Adding callbacks](www.google.com).   
 ```java
+    //with AdListener
     View banner = mMobvistaAd.getBannerAdView(this, mAdListener);
 ```
-Then you get the banner view, add to your layout. example:
+Then you get the banner view, add to your layout.    
+Example:
 ```java
     //here is our banner view
      View banner = mMobvistaAd.getBannerAdView(this, null);
