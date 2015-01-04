@@ -28,3 +28,8 @@ And you can check the ad is ready to show by this code:
     //check the ad is ready, you can call this method anytime you want.
     mMobvistaAd.isFullscreenAdReady();
 ```
+
+We strongly recommend displaying the full screen ad on the app start phase, exit phase or other interactive phase, for example when user finish a stage in the app. 
+
+
+
