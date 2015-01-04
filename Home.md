@@ -14,7 +14,7 @@ _Version 3.0.3_
 * [3D App-Wall](https://github.com/mobvistateam/ADN/wiki/3D-App-Wall)  
 * [Expandable Interstitial](https://github.com/mobvistateam/ADN/wiki/Expandable-Interstitial)
 * [Floating icon](https://github.com/mobvistateam/ADN/wiki/Floating-icon)  
-* [Interactive Ads](https://github.com/mobvistateam/ADN/wiki/Interactive)   
+* [Interactive Ads](https://github.com/mobvistateam/ADN/wiki/Interactive-ads)   
 * [Banner](https://github.com/mobvistateam/ADN/wiki/Banner) 
 
 **Advanced Usage**     
