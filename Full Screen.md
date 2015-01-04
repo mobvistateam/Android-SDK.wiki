@@ -1,4 +1,4 @@
-Beautifully designed by Mobvista, Full screen is even more capable than before. With excellent user experience, it helps you to earn more and engage more.    
+Beautifully designed by Mobvista, Full screen is even more capable than before. With excellent user experience, it helps you earn more and engage more.    
   
 ```java
     //simply use 
