@@ -71,6 +71,8 @@ In your activity, go to the OnCreate method and before calling setContentView(),
     //Initialization SDK
     MobvistaAd mMobvistaAd = new MobvistaAd(this, ”your app ID”, ”your apiKey”);
 ```
+> Note: You can find API KEY and APP ID in the [Developer portal](https://dev.mobvista.com/user/login/).
+
 And some life cycle callbacks, these methods are mandatory for all the ad formats:
 ```java
     @Override 
