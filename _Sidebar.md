@@ -8,7 +8,7 @@
 * [Expandable Interstitial](https://github.com/mobvistateam/ADN/wiki/Expandable-Interstitial)
 * [Floating icon](https://github.com/mobvistateam/ADN/wiki/Floating-icon)  
 * [Interactive Ads](https://github.com/mobvistateam/ADN/wiki/Interactive-ads)   
-* [Banner](https://github.com/mobvistateam/ADN/wiki/Banner) )    
+* [Banner](https://github.com/mobvistateam/ADN/wiki/Banner)    
       
 **Advanced Usage**     
 * [Permissions Explained](https://github.com/mobvistateam/ADN/wiki/Permissions-Explained)       
