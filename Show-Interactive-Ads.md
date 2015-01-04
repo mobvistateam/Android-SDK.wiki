@@ -1,4 +1,4 @@
-Engaging animation to attract more users’ attention, it can also be customized by yourself.
+With engaging animation to attract more users' attention, interactive ad provides a new entrance for your app. In addition, the animation can be customized by yourself.
 
 ```java
     //simply use
