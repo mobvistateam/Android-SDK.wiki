@@ -1,4 +1,4 @@
-Float icon ads provide a new entrance, it has the best click through rate with a small red dot interests users to find more. What’s more, you can customize the icon to fit for your app design.
+Float icon ad provides a new entrance, it has the best click through rate with a small red dot interests users to find more. What’s more, you can customize the icon to fit for your app design.
 
 ```java
     //simply use
