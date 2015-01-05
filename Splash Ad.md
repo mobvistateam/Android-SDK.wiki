@@ -2,7 +2,7 @@ Show an ad when loading your app, and it can be used as a loading splash page in
 ```java
 //In onCreate()
 //simply use
-mMobAd.showSplashAd(null, R.drawable.logo, "My App Name");
+mMobAd.showSplashAd(null, R.drawable.logo, "My_App_Name");
 ```
 Parameters:     
 * Logo: 128*128 is recommended.    
