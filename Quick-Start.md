@@ -69,7 +69,7 @@ Under the <application> element, add your new activities
 In your activity, go to the OnCreate method and before calling setContentView(),  create MobvistaAd instance:
 ```java
     //Initialization SDK
-    MobvistaAd mMobvistaAd = new MobvistaAd(this, ”your app ID”, ”your apiKey”);
+    MobvistaAd mMobvistaAd = new MobvistaAd(this, "your_app_ID", "your_apiKey");
 ```
 > Note: You can find API KEY and APP ID in the [Developer portal](https://dev.mobvista.com/user/login/).
 
