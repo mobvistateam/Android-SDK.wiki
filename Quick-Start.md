@@ -78,17 +78,17 @@ And some life cycle callbacks, these methods are mandatory for all the ad format
     @Override 
     Protected void onResume() {
         super.onResume();
-        mMobAd.onResume();
+        mMobvistaAd.onResume();
     }
     @Override 
     Protected void onPause() {
-        super. onPause();
-        mMobAd. onPause();
+        super.onPause();
+        mMobvistaAd.onPause();
     }
     @Override 
     Protected void onDestroy() {
-        super. onDestroy();
+        super.onDestroy();
         // important for release memory
-        mMobAd. onDestroy();
+        mMobvistaAd.onDestroy();
     }
 ```
