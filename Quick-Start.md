@@ -75,7 +75,7 @@ In your activity, go to the OnCreate method and before calling setContentView(),
 
 And some life cycle callbacks in your activity, like onResume(), onPause() and onDestroy(), these methods are mandatory for all the ad formats:
 ```java
-    //Example
+    //Example:
     @Override 
     Protected void onResume() {
         super.onResume();
