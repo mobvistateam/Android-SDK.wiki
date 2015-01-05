@@ -75,6 +75,7 @@ In your activity, go to the OnCreate method and before calling setContentView(),
 
 And some life cycle callbacks, these methods are mandatory for all the ad formats:
 ```java
+    //Example
     @Override 
     Protected void onResume() {
         super.onResume();
