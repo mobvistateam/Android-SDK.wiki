@@ -29,7 +29,7 @@ And you can check the ad is ready to show by this code:
     mMobvistaAd.isFullscreenAdReady();
 ```
 
-We strongly recommend displaying the full screen ad on the app start phase, exit phase or other interactive phase, for example when user finish a stage in the app. 
+**We strongly recommend displaying the full screen ad on the app start phase, exit phase or other interactive phase, for example when user finish a stage in the app.**
 
 * [Try Splash Ad](https://github.com/mobvistateam/ADN/wiki/Splash-Ad)       
 * [Try Interval Ad](https://github.com/mobvistateam/ADN/wiki/Interval-Ad)  
