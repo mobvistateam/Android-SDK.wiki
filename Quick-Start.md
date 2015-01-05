@@ -55,7 +55,7 @@ Under the <application> element, add your new activities
 	<activity android:name="com.adsdk.sdk.mraid.MraidBrowser"
 	    android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" />
 
-	<!-- For stratapp -->
+	<!-- For startapp -->
 	<activity android:name="com.startapp.android.publish.list3d.List3DActivity"
 	    android:theme="@android:style/Theme" />
 	
