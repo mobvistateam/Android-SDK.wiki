@@ -73,7 +73,7 @@ In your activity, go to the OnCreate method and before calling setContentView(),
 ```
 > Note: You can find API KEY and APP ID in the [Developer portal](https://dev.mobvista.com/user/login/).
 
-And some life cycle callbacks, these methods are mandatory for all the ad formats:
+And some life cycle callbacks in your activity, like onResume(), onPause() and onDestroy(), these methods are mandatory for all the ad formats:
 ```java
     //Example
     @Override 
