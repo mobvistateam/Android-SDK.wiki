@@ -12,7 +12,7 @@ _Version 3.0.3_
 **Show ads**        
 * [Full screen](https://github.com/mobvistateam/ADN/wiki/Full-Screen)       
 * [3D App-Wall](https://github.com/mobvistateam/ADN/wiki/3D-App-Wall)  
-* [Expandable Interstitial](https://github.com/mobvistateam/ADN/wiki/Expandable-Interstitial)
+* [Overlay](https://github.com/mobvistateam/ADN/wiki/Overlay)
 * [Floating icon](https://github.com/mobvistateam/ADN/wiki/Floating-icon)  
 * [Interactive Ads](https://github.com/mobvistateam/ADN/wiki/Interactive-ads)   
 * [Banner](https://github.com/mobvistateam/ADN/wiki/Banner) 
