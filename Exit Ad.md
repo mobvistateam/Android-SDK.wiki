@@ -5,7 +5,7 @@ Show an ad when users exit your app, with a well designed overlay, you catch the
     public boolean onKeyDown(int keyCode, KeyEvent event) {
         if (event.getKeyCode() == KeyEvent.KEYCODE_BACK
                 && event.getAction() == KeyEvent.ACTION_DOWN) {
-            mMobvistaAd.showQuitAd ();
+            mMobvistaAd.showQuitAd (null);
             return true;
         }
         return super.onKeyDown(keyCode, event);
