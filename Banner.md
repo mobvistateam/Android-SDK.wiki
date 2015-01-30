@@ -20,4 +20,4 @@ Example:
     mainLayout.addView(banner);
 ```
 
-Note: Banner supports mediation, update your configuration in https://dev.mobvista.com/user/login/
+> Note: Banner supports mediation, update the configuration on your [Dashboard](https://dev.mobvista.com/user/login/).
