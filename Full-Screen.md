@@ -1,5 +1,7 @@
 Beautifully designed by Mobvista, Full screen is even more capable than before. With excellent user experience, it helps you earn more and engage more.    
-  
+
+> Note: Full Screen supports mediation, update your configuration in https://dev.mobvista.com/user/login/
+
 ```java
     //simply use 
     //show the ad we loaded.
@@ -34,5 +36,4 @@ And you can check the ad is ready to show by this code:
 * [Try Splash Ad](https://github.com/mobvistateam/ADN/wiki/Splash-Ad)       
 * [Try Interval Ad](https://github.com/mobvistateam/ADN/wiki/Interval-Ad)  
 * [Try Exit Ad](https://github.com/mobvistateam/ADN/wiki/Exit-Ad)
-
 
