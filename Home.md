@@ -1,6 +1,6 @@
 #### How to integrate Mobvista Ads SDK(Android) 
 
-_Version 3.0.3_
+_Version 3.0.6_
 
 > **Introduction**
 > This document will guide you through the integration process of Mobvista Android SDK, which will help you monetize your traffic from Android applications. 
