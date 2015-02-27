@@ -20,4 +20,5 @@ _Version 3.0.6_
 **Advanced Usage**     
 * [Permissions Explained](https://github.com/mobvistateam/ADN/wiki/Permissions-Explained)       
 * [Adding Callbacks](https://github.com/mobvistateam/ADN/wiki/Adding-Callbacks)       
-* [Code Obfuscation](https://github.com/mobvistateam/ADN/wiki/Code-Obfuscation)      
+* [Code Obfuscation](https://github.com/mobvistateam/ADN/wiki/Code-Obfuscation)    
+* [HTML5 Link]()   
