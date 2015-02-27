@@ -21,4 +21,4 @@ _Version 3.0.6_
 * [Permissions Explained](https://github.com/mobvistateam/ADN/wiki/Permissions-Explained)       
 * [Adding Callbacks](https://github.com/mobvistateam/ADN/wiki/Adding-Callbacks)       
 * [Code Obfuscation](https://github.com/mobvistateam/ADN/wiki/Code-Obfuscation)    
-* [HTML5 Link]()   
+* [HTML5 Link](https://github.com/mobvistateam/ADN/wiki/How-to-integrate-Mobvista-H5-Link)   
