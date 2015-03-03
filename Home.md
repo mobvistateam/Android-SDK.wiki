@@ -1,6 +1,6 @@
 #### How to integrate Mobvista Ads SDK(Android) 
 
-_Version 3.1.0_  &nbsp;&nbsp;&nbsp;&nbsp; [For V3.0.8 or lower, see here.](https://github.com/mobvistateam/ADN/wiki/v3.0.8-or-lower)
+_Version 3.1.0_  &nbsp;&nbsp;&nbsp;&nbsp; [For v3.0.8 or lower, see here.](https://github.com/mobvistateam/ADN/wiki/v3.0.8-or-lower)
 
 > **Introduction**
 > This document will guide you through the integration process of Mobvista Android SDK, which will help you monetize your traffic from Android applications. 
