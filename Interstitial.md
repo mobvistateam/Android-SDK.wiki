@@ -22,7 +22,6 @@ Integrating with AdListener callback (**Recommended**)
             @Override
             public void onAdLoaded() {
                 //now we get the ad loaded, show it.
-                //You can replace the AdListener when calling showAd(), see showAd(AdListener listener)
                 mMobvistaAd.showAd();
             }
             //hide other method here...
