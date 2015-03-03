@@ -10,7 +10,7 @@ Beautifully designed by Mobvista, Interstitial is even more capable than before.
     mMobvistaAd.showAd(); 
 ```
 
-### AdListener Callback
+#### AdListener Callback
     
 > **IMPORTANT:** loading an ad might take a few seconds so it's important not to show the ad immediately after loading it. In case you call showAd() while the ad hasn't been successfully loaded yet, nothing will be displayed. You can use the **AdListener** callback to check if an ad was loaded and ready to use (see [Adding Callbacks](https://github.com/mobvistateam/ADN/wiki/Adding-Callbacks)).
 
@@ -20,6 +20,7 @@ Integrating with AdListener callback (**Recommended**)
             @Override
             public void onAdLoaded() {
                 //now we get the ad loaded, show it.
+                //showAd() can also with an AdListener, see showAd(AdListener listener)
                 mMobvistaAd.showAd();
             }
             //hide other method here...
@@ -27,14 +28,32 @@ Integrating with AdListener callback (**Recommended**)
 ```
 
 
-### Scenario
+#### Scenario
 
-**Displaying the Interstitial ad on the app start phase, exit phase or other interactive phase, right place to display the ad will greatly improve your eCPM. Scenario is to help you to do this choice smartly**
+Displaying the Interstitial ad on the app start phase, exit phase or other interactive phase, Scenario is to help you to do this choice smartly.
      
 Example:
      
+```java
+    //you can cache different scenario (like onCreate() lifecycle), and show it when you want.
+    mMobvistaAd.loadAd(this, mAdListener(), MobvistaAd.SCENARIO_SPLASH);
+    mMobvistaAd.loadAd(this, mAdListener(), MobvistaAd.SCENARIO_INTERSTITIAL);
 
-**We strongly recommend displaying the Interstitial ad on the app start phase, exit phase or other interactive phase, for example when user finish a stage in the app.**
+    // hide other code here...
 
+    // when you want to dialpay an normal Interstitial
+    mMobvistaAd.showAd(MobvistaAd.SCENARIO_INTERSTITIAL);
+    
+    // hide other code here...
+
+    // when you want to dialpay an splash
+    mMobvistaAd.showAd(MobvistaAd.SCENARIO_SPLASH);
+
+```
+     
+
+**We strongly recommend use the scenario feature. it will greatly improve your eCPM.**    
+For more detail about scenario, see below:
+* [Normal Interstitial Ad](https://github.com/mobvistateam/ADN/wiki/Splash-Ad)         
 * [Try Splash Ad](https://github.com/mobvistateam/ADN/wiki/Splash-Ad)       
 * [Try Exit Ad](https://github.com/mobvistateam/ADN/wiki/Exit-Ad)
