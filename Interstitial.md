@@ -60,3 +60,4 @@ For more detail about scenario, see below:
 * [Normal Interstitial Ad](https://github.com/mobvistateam/ADN/wiki/Splash-Ad)         
 * [Try Splash Ad](https://github.com/mobvistateam/ADN/wiki/Splash-Ad)       
 * [Try Exit Ad](https://github.com/mobvistateam/ADN/wiki/Exit-Ad)
+* [Try Interactive Ad](https://github.com/mobvistateam/ADN/wiki/Interactive-ads)
