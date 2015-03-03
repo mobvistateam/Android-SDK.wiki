@@ -1,7 +1,7 @@
 Show an ad when loading your app, and it can be used as a loading splash page in your app.
 ```java
     //In onCreate()
-    mob.loadAd(this, new AdListener() {
+    mMobvistaAd.loadAd(this, new AdListener() {
         @Override
         public void onAdLoaded() {
             mMobvistaAd.showAd(MobvistaAd.SCENARIO_SPLASH);
