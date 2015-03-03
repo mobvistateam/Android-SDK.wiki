@@ -79,6 +79,12 @@ And some life cycle callbacks in your activity, like onResume(), onPause() and o
 ```java
     //Example:
     @Override 
+    Protected void onDestroy() {
+        super.onDestroy();
+        //onDestroy() is important for release memory, strongly recommended.
+        mMobvistaAd.onDestroy();
+    }
+    @Override 
     Protected void onResume() {
         super.onResume();
         mMobvistaAd.onResume();
@@ -88,10 +94,14 @@ And some life cycle callbacks in your activity, like onResume(), onPause() and o
         super.onPause();
         mMobvistaAd.onPause();
     }
-    @Override 
-    Protected void onDestroy() {
-        super.onDestroy();
-        // important for release memory
-        mMobvistaAd.onDestroy();
+    @Override
+    protected void onStart() {
+        super.onStart();
+        mMobvistaAd.onStart();
+    }
+    @Override
+    protected void onStop() {
+        super.onStop();
+        mMobvistaAd.onStop();
     }
 ```
