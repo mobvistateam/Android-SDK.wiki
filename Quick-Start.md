@@ -37,10 +37,10 @@ Under the main manifest tag, add the following permissions:
 Under the <application> element, add your new activities
 ```xml
 	<!-- MobvistaSDK *begin* -->
-        <activity android:name="com.mobvista.sdk.core.ad.AdActivity"
-            android:configChanges="orientation|keyboardHidden|screenSize" 
-            android:windowSoftInputMode="adjustPan"
-            android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+	<activity android:name="com.mobvista.sdk.core.ad.AdActivity"
+	    android:configChanges="orientation|keyboardHidden|screenSize" 
+	    android:windowSoftInputMode="adjustPan"
+	    android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
 	
 	<!-- For admob -->
 	<activity android:name="com.google.ads.AdActivity"
