@@ -57,7 +57,7 @@ Example:
 
 **We strongly recommend use the scenario feature. it will greatly improve your eCPM.**    
 For more detail about scenario, see below:
-* [Normal Interstitial Ad](https://github.com/mobvistateam/ADN/wiki/Splash-Ad)         
+* [Normal Interstitial Ad](https://github.com/mobvistateam/ADN/wiki/Normal-Interstitial-Ad)         
 * [Try Splash Ad](https://github.com/mobvistateam/ADN/wiki/Splash-Ad)       
 * [Try Exit Ad](https://github.com/mobvistateam/ADN/wiki/Exit-Ad)
 * [Try Interactive Ad](https://github.com/mobvistateam/ADN/wiki/Interactive-ads)
