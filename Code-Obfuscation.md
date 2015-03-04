@@ -3,4 +3,5 @@
     
 ```
 -keep class com.mobvista.** {*; } 
+-keep interface com.mobvista.** {*; } 
 ```
