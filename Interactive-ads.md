@@ -16,7 +16,7 @@ or you can define the icon by yourself, and cache the ad.
     }, MobvistaAd.SCENARIO_INTERSTITIAL);
 ```
     
-or you can define the view by yourself, and let SDK to handle the onClick() event.
+Also you can define the view by yourself, let SDK handle the onClick() event.
 ```java
     //here is a view in your layout
     ImageView mIcon = new ImageView(this);
@@ -34,4 +34,4 @@ or you can define the view by yourself, and let SDK to handle the onClick() even
 Optional Parameters:    
 The param is an object, you can pass int or view
 * int: the resourceId for custom icon.   
-* view: any view in your layout, and SDK will handle the onClick event.
+* view: any view in your layout, SDK will handle the onClick event.
