@@ -1,4 +1,4 @@
-Interactive is and other choice for display interstitial ad. It is a little icon that floating in screen, when clicked, trigger the loaded interstitial ad.
+Interactive ad is another choice for displaying interstitial ad. It is a little icon floating in the screen, when clicked, the loaded interstitial ad will be triggered .
 
 ```java
     //simply use
