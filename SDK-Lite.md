@@ -6,7 +6,12 @@ The "Lite" version of MobvistaSDK is design for experienced developers & highly 
 
 ### Interface Ranking
 
-> For different situation, interfaces are classify into 3 "Rank", from Rank1 - Rank3, different rank can **not** be mixed use, choose one rank a time.
+> For different situation, interfaces are classify into 3 "Rank", from Rank1 - Rank3, different rank can **not** be mixed use, choose one rank a time.    
+    
+Rank1: for advanced use, raw data, nothing else.      
+Rank2: for normal use, easy tracking, such like: APP list style    
+Rank3: for simple use, 2 line code , such like: icon style    
+    
 
 ### Interface Detail
 
