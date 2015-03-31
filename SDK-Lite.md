@@ -6,7 +6,7 @@ The "Lite" version of MobvistaSDK is design for experienced developers & highly 
 
 ### Interface Ranking
 
-For different situation, interfaces are classify into 3 "Rank", from Rank1 - Rank3, different rank can not be mixed use, choose one rank a time.
+For different situation, interfaces are classify into 3 "Rank", from Rank1 - Rank3, different rank can **not** be mixed use, choose one rank a time.
 
 ### Interface Detail
 
