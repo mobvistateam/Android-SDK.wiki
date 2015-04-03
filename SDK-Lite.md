@@ -71,7 +71,7 @@ A simple way to bind ad to view, you just passing a view to SDK, it will bind th
 
 Or with listener
 
-···java
+```java
 
  //Initialization the SDK
  mobvistaAd = new MobvistaAd(this, "1",  "8a74b3df992e13e1ef0f70d72a35c6d2"); 
