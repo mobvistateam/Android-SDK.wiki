@@ -1,6 +1,6 @@
 ###Mobvista SDk Lite
 
-###V4.0.0
+###V4.0.1
 
 The "Lite" version of MobvistaSDK is design for experienced developers & highly customized situation. It provided some raw-data level interfaces, such as campaigns data,tracking url. Developer can have own UI & interaction design with this data. Ads can be completely native.
 
@@ -67,7 +67,43 @@ A simple way to bind ad to view, you just passing a view to SDK, it will bind th
  
  //return: boolean, true=bind success, false=failed
 
+```
 
+Or with listener
+
+···java
+
+ //Initialization the SDK
+ mobvistaAd = new MobvistaAd(this, "1",  "8a74b3df992e13e1ef0f70d72a35c6d2"); 
+    
+ //the 2nd param here is to set "preClick" feature
+ //with "preClick" feature, SDK will auto go through redirection & get the final url of campaign.
+ mMobvistaAd.bind(view, true, new AdListener() {
+            @Override
+            public void onViewClick(Campaign campaign) {
+                //view clicked
+            }
+
+            @Override
+            public void onFinish(Campaign campaign, String url) {
+                //reach GooglePlay or webpage
+            }
+
+            @Override
+            public void onFailed(Campaign campaign, String msg) {
+                //redirection failed
+            }
+
+            @Override
+            public void onDownloadStart(Campaign campaign) {
+                //start download an APK (only APK Campaign will invoke this callback)
+            }
+
+            @Override
+            public void onDownloadFinish(Campaign campaign) {
+                //finished download an APK (only APK Campaign will invoke this callback)
+            }
+        });
 ```
 
 
