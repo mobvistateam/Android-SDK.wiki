@@ -23,3 +23,23 @@ Example:
 ```
 
 > Note: Banner supports mediation, update the configuration on your [Dashboard](https://dev.mobvista.com/user/login/).
+
+# Multiple Banners
+For adding two banners (on the top and bottom of the view) you can use the code bellow:
+```java
+    private MobvistaAd mMobvistaAd;
+    private View bannerH, bannerF;
+    private RelativeLayout head,foot;
+...
+    protected void onCreate(Bundle savedInstanceState) {
+...
+        mMobvistaAd = new MobvistaAd(MainActivity.this, APP_ID, APP_KEY);
+        synchronized (mMobvistaAd) {
+            bannerH =  mMobvistaAd.getBannerAdView(MainActivity.this,null);
+            head.addView(bannerH);
+            bannerF = new View(MainActivity.this);
+            bannerF = mMobvistaAd.getBannerAdView(MainActivity.this,null);
+            foot.addView(bannerF);
+        }
+}
+```
